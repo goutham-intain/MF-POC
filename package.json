@@ -1,0 +1,17 @@
+{
+  "name": "orbit-dashboard",
+  "version": "1.0.0",
+  "scripts": {
+    "start:host": "cd host && npm start",
+    "start:analytics": "cd analytics-remote && npm start",
+    "start:users": "cd users-remote && npm start",
+    "start:tickets": "cd tickets-remote && npm start",
+    "install:all": "npm run install:host && npm run install:analytics && npm run install:users && npm run install:tickets",
+    "install:host": "cd host && npm install",
+    "install:analytics": "cd analytics-remote && npm install",
+    "install:users": "cd users-remote && npm install",
+    "install:tickets": "cd tickets-remote && npm install"
+  },
+  "description": "Micro Frontend POC with Module Federation and Material UI",
+  "license": "MIT"
+}
